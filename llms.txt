@@ -30,6 +30,7 @@
 ## Baking know-how (articles)
 
 - [Baker's Percentage Explained | BakeCalc](https://bakecalc.club/articles/bakers-percentage-explained): Baker's percentage sounds intimidating. It's not. Once you understand this one ratio, you can scale any recipe up or down in your head.
+- [Baking for One: Small Batches That Actually Work | BakeCalc](https://bakecalc.club/articles/baking-for-one): How to halve a recipe without wrecking it: 25 g of egg, pan area at 0.56 for 6-inch against 8-inch, bake time that barely moves, which recipes halve cleanly, and what a small batch really costs.
 - [Baking Powder vs Baking Soda | BakeCalc](https://bakecalc.club/articles/baking-powder-vs-baking-soda): Baking powder and baking soda are not interchangeable. Here's what each one does, how to test if yours is still good, and why some recipes call for both.
 - [Baking with Honey Instead of Sugar — A Practical Guide | BakeCalc](https://bakecalc.club/articles/baking-with-honey-instead-of-sugar): How to substitute honey for sugar in baking without ruining your recipe. Real conversion ratios, temperature adjustments, and the chemistry that actually ma…
 - [3 Ways to Substitute Buttermilk | BakeCalc](https://bakecalc.club/articles/buttermilk-substitute-baking): No buttermilk? 3 ways to fake it with stuff already in your fridge. Ratios, timing, and which method to use for pancakes vs cake vs fried chicken.
